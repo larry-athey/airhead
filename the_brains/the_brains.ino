@@ -277,7 +277,11 @@ void setup() {
 
     // Start WiFi Access Point
     WiFi.mode(WIFI_AP);
-    WiFi.softAP(ap_ssid,ap_password);
+    uint8_t protocol = WIFI_PROTOCOL_11B | WIFI_PROTOCOL_11G | WIFI_PROTOCOL_11N;
+    esp_wifi_set_protocol(WIFI_IF_AP,protocol);
+    esp_wifi_set_bandwidth(WIFI_IF_AP,WIFI_BW_HT20);
+    esp_wifi_set_max_tx_power(84);
+    WiFi.softAP(ap_ssid,ap_password,6);
     IPAddress myIP = WiFi.softAPIP();
     Serial.print("AP IP address: ");
     Serial.println(myIP);

@@ -14,7 +14,8 @@
 //
 // Inline functions used for modular unit organization
 //------------------------------------------------------------------------------------------------
-#include "WiFi.h"                // WiFi networking support library
+#include "WiFi.h"                // ESP32 high-level WiFi connectivity library
+#include "esp_wifi.h"            // ESP32 low-level WiFi connectivity library
 #include "WebServer.h"           // Basic web server library
 #include "ESPmDNS.h"             // Bonjour/ZeroConf support library
 #include "Update.h"              // ESP32 live firmware update library
