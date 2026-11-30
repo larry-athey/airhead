@@ -12,6 +12,12 @@ A: No, there's a huge difference between suspended solids and a bucket of mash. 
 
 ---
 
+Q: Why does a person have to stop a run before they can change settings?
+
+A: Numerous reasons, but the main reason is because every Value+/Value- button press writes new values to the flash memory and that flash memory is only read at the time that the start button is pressed. If the Airhead ran a web server like the Boilermaker does, things would work differently.
+
+---
+
 Q: Why does a thermometer in the boiler show a higher temperature than I see on the screen?
 
 A: An immersion thermometer is reading the liquid temperature and the Airhead thermometer is reading the vessel temperature. This is why they used a 150F snap switch to open up when the water in the boiler hits 212F. Press the home button _(the gold circle to the left of the screen)_ to enter configuration mode. You can adjust the temperature sensor correction factor -15C to +15C to dial in your sensor readings. Be sure that your temperature sensor is installed with thermal compound for the best results. For more details, see the page [Configuration.md](https://github.com/larry-athey/airhead/blob/main/Instructions/Calibration.md)
