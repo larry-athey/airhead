@@ -14,7 +14,7 @@ A: No, there's a huge difference between suspended solids and a bucket of mash. 
 
 Q: Why does a person have to stop a run before they can change settings?
 
-A: Numerous reasons, but the main reason is because every Value+/Value- button press writes new values to the flash storage and that flash is only read at the time that the start button is pressed. If I were to read from and write to the flash storage every second it would affect the timing and cause lags in screen updates. If the Airhead ran side-by-side with a web server like the Boilermaker does, things would work differently here.
+A: Numerous reasons, but the main reason is because every Value+/Value- button press writes new values to the flash storage and that flash is only read at the time that the start button is pressed. If I were to read from and write to the flash storage every second it would affect the timing and cause lags in screen updates. If the Airhead ran in parallel with a web server like the Boilermaker does, things would work differently.
 
 ---
 
