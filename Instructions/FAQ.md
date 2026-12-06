@@ -40,6 +40,12 @@ A: Sort of, but it's just based on basic physics. The higher your starting ABV, 
 
 ---
 
+Q: I always run a mode 2 at 100C to distill water for cutting, is there an easy way to clean up the leftover minerals?
+
+A: Absolutely, add 2 teaspoons of citric acid powder to your water before you distill it. The minerals will remain in the solution rather than caking to the sides and bottom of your boiler. The citric acid won't come through with the water vapor, so you won't end up with sour distilled water. Just rinse out the boiler with clean water and you're done.
+
+---
+
 Q: Why does it appear that you do everything in celcius and fahrenheit is an after-thought?
 
 A: Because that's just the way the world works. The temperature sensor used in the Airhead outputs its readings in celcius and bloating the code with bidirectional temperature translations just to satisfy one country on the planet doesn't make sense. Unlike a normal computer, an ESP32 doesn't have an endless pool of storage space and RAM. But, that's the beauty of open source, create your own fork of the code and bloat it if you want to. 45+ years of programming has taught me that wasteful coding equals crappy performance.
