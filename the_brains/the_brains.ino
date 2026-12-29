@@ -96,7 +96,7 @@ byte RestPeriod = 0;             // How many seconds to rest after the target te
 byte ActiveButton = 0;           // Currently selected touch-screen button
 byte AppMode = 0;                // 0 = Airhead mode, 1 = μBoilermaker mode
 char Runtime[10];                // HH:MM:SS formatted time of the current distillation run
-String Version = "1.0.2c";       // Current release version of the project
+String Version = "1.0.4";        // Current release version of the project
 //------------------------------------------------------------------------------------------------
 // Coordinates for touch-screen buttons (Modes 1 and 2)
 int ModeX1 = 0, ModeY1 = 0, ModeX2 = 158, ModeY2 = 84;
